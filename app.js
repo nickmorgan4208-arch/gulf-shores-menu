@@ -12,10 +12,10 @@
   const locations = {
     creve: { name: 'Creve Coeur', address: '12528 Olive Blvd, Creve Coeur, MO 63141', phone: '314-878-3306', tel: '3148783306', maps: '12528+Olive+Blvd+Creve+Coeur+MO+63141', hours: 'Mon–Thu 11:00am–9:00pm · Fri–Sat 11:00am–10:00pm · Sun 11:00am–9:00pm' },
     peters: { name: 'St. Peters', address: '5256 N Service Road, St. Peters, MO 63376', phone: '636-279-1610', tel: '6362791610', maps: '5256+N+Service+Road+St.+Peters+MO+63376', hours: 'Mon–Thu 11:00am–9:00pm · Fri–Sat 11:00am–10:00pm · Sun 11:00am–9:00pm' },
-    edwardsville: { name: 'Edwardsville', address: '215 Harvard Dr, Edwardsville, IL 62025', phone: '618-650-9106', tel: '6186509106', maps: '215+Harvard+Dr+Edwardsville+IL+62025', hours: 'Hours not published here.' }
+    edwardsville: { name: 'Edwardsville', address: '215 Harvard Dr, Edwardsville, IL 62025', phone: '618-650-9106', tel: '6186509106', maps: '215+Harvard+Dr+Edwardsville+IL+62025', hours: 'Permanently closed (Google Maps). Relocated to Fairview Heights, IL.' }
   };
   const images = [
-    'gs_AdobeStock_721885966.webp', 'gs_AdobeStock_721885966.webp', 'gs_297944524_10160073187581125_3960542467291904546_n.webp',
+    'gs_AdobeStock_721885966.webp', 'gs_Header_Image_for_Home_page_-tinypng.webp', 'gs_297944524_10160073187581125_3960542467291904546_n.webp',
     'gs_299932721_10160093214846125_89568892353165140_n.webp', 'gs_image.webp', 'gs_AdobeStock_629976407__1__crawfish_gumbo.webp',
     'gs_AdobeStock_491681265.webp', 'gs_AdobeStock_624929745.webp', 'gs_image.webp', 'gs_355694215_639003584924326_7392430921866966686_n.webp'
   ];
@@ -410,7 +410,7 @@
       renderSignatures(); renderMealTabs(); renderMenu(); setupSearch(); setupLocations();
       setupBrunchGuard();
       heroEntrance(); heroScroll(); headerMotion(); signatureScroll(); setupPhotoReveals(); setupResizeRefresh();
-      setupHeroPointerLight(); setupMobileCarouselProgress(); setupRoutePulse();
+      setupHeroPointerLight(); setupMobileCarouselProgress(); /* route pulse removed: stray dot above THREE SHORES, ONE TABLE */
       if (hasGSAP && ScrollTrigger) { ScrollTrigger.refresh(); window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true }); }
       document.body.classList.add('is-ready');
     } catch (error) {
