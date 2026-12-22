@@ -10,3 +10,10 @@
 
 .signatures-head h2 em{color:#C8341F!important}
 
+/* v4 surgical fixes */
+.hero,.hero-inner{min-height:100svh;height:100svh}
+.hero-inner{padding-bottom:clamp(120px,14vh,150px)}
+.roll-clip{display:block;overflow:hidden}
+.roll-clip>*{will-change:transform,opacity}
+@media (max-width:800px){.hero,.hero-inner{min-height:112svh;height:112svh}.hero-inner{padding-bottom:122px}.mobile-dock{display:none!important}}
+

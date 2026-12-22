@@ -15,11 +15,12 @@
     edwardsville: { name: 'Edwardsville', address: '215 Harvard Dr, Edwardsville, IL 62025', phone: '618-650-9106', tel: '6186509106', maps: '215+Harvard+Dr+Edwardsville+IL+62025', hours: 'Hours not published here.' }
   };
   const images = [
-    'gs_AdobeStock_721885966.webp', 'gs_AdobeStock_629976407__1__crawfish_gumbo.webp', 'gs_image_original__1_.webp',
-    'gs_299932721_10160093214846125_89568892353165140_n.webp', 'gs_meat-g5c5559e05_1920.webp', 'gs_pasta-g61785e635_1920.webp',
+    'gs_AdobeStock_721885966.webp', 'gs_AdobeStock_721885966.webp', 'gs_297944524_10160073187581125_3960542467291904546_n.webp',
+    'gs_299932721_10160093214846125_89568892353165140_n.webp', 'gs_image.webp', 'gs_AdobeStock_629976407__1__crawfish_gumbo.webp',
     'gs_AdobeStock_491681265.webp', 'gs_AdobeStock_624929745.webp', 'gs_image.webp', 'gs_355694215_639003584924326_7392430921866966686_n.webp'
   ];
-  const state = { data: null, category: 'dinner', location: localStorage.getItem('gs-location') || 'creve', query: '', activeSection: '', lenis: null, lastScroll: 0, switcherBusy: false };
+  const locationTextSelectors = ['#location-name', '#location-address', '#location-hours', '#location-phone', '#location-note'];
+  const state = { data: null, category: 'dinner', location: localStorage.getItem('gs-location') || 'creve', query: '', activeSection: '', lenis: null, lastScroll: 0, switcherBusy: false, locationSwitchTween: null };
 
   const htmlEscape = (value = '') => String(value).replace(/[&<>'"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
   const formatPrice = (value = '') => {
@@ -115,10 +116,10 @@
       const y = self.scroll();
       const header = $('#site-header');
       header.classList.toggle('is-scrolled', y > 40);
-      if (y > lastY + 8 && y > 130) header.classList.add('is-hidden');
+      if (window.innerWidth > 800 && y > lastY + 8 && y > 130) header.classList.add('is-hidden');
       if (y < lastY - 8) header.classList.remove('is-hidden');
+      if (window.innerWidth <= 800) header.classList.remove('is-hidden');
       lastY = y;
-      $('.mobile-dock').classList.toggle('is-visible', y > window.innerHeight * .8);
     }});
     gsap.to('.scroll-progress span', { width: '100%', ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: .2 } });
   }
@@ -133,15 +134,21 @@
     if (stateBefore && !prefersReduced) Flip.from(stateBefore, { duration: .6, ease: 'back.out(1.45)', absolute: true });
   }
 
-  function rollText(selector, text) {
-    const element = $(selector);
-    if (!element) return;
-    if (!hasGSAP || prefersReduced) { element.textContent = text; return; }
-    gsap.killTweensOf(element);
-    gsap.to(element, { yPercent: -100, opacity: 0, duration: .18, ease: 'power2.in', onComplete: () => {
-      element.textContent = text;
-      gsap.fromTo(element, { yPercent: 100, opacity: 0 }, { yPercent: 0, opacity: 1, duration: .5, ease: 'back.out(1.2)' });
-    }});
+  function updateLocationText(location, note, animate) {
+    const elements = locationTextSelectors.map(selector => $(selector)).filter(Boolean);
+    if (!elements.length) return;
+    if (state.locationSwitchTween) state.locationSwitchTween.kill();
+    if (!hasGSAP || prefersReduced || !animate) {
+      elements.forEach(element => { element.textContent = element.id === 'location-name' ? location.name : element.id === 'location-address' ? location.address : element.id === 'location-hours' ? location.hours : element.id === 'location-phone' ? location.phone : note; });
+      if (hasGSAP) gsap.set(elements, { clearProps: 'transform,opacity', y: 0, yPercent: 0, opacity: 1 });
+      return;
+    }
+    gsap.killTweensOf(elements);
+    gsap.set(elements, { clearProps: 'transform,opacity', y: 0, yPercent: 0, opacity: 1 });
+    state.locationSwitchTween = gsap.timeline();
+    state.locationSwitchTween.to(elements, { y: -10, opacity: 0, duration: .2, stagger: .03, ease: 'power2.in' })
+      .add(() => elements.forEach(element => { element.textContent = element.id === 'location-name' ? location.name : element.id === 'location-address' ? location.address : element.id === 'location-hours' ? location.hours : element.id === 'location-phone' ? location.phone : note; }))
+      .fromTo(elements, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: .45, stagger: .03, ease: 'power3.out', clearProps: 'transform,opacity' });
   }
 
   function setLocation(key, animate = true) {
@@ -150,12 +157,11 @@
     state.location = key;
     localStorage.setItem('gs-location', key);
     $$('#locations [data-location]').forEach(button => button.setAttribute('aria-selected', String(button.dataset.location === key)));
-    rollText('#location-name', location.name); rollText('#location-address', location.address); rollText('#location-hours', location.hours); rollText('#location-phone', location.phone);
     const maps = `https://www.google.com/maps/search/?api=1&query=${location.maps}`;
     ['#location-call', '#header-call', '#dock-call'].forEach(selector => { const element = $(selector); if (element) element.href = `tel:${location.tel}`; });
     ['#location-directions', '#header-directions', '#dock-directions'].forEach(selector => { const element = $(selector); if (element) element.href = maps; });
     const note = key === 'edwardsville' ? 'Brunch is not available at Edwardsville, IL. Last table seated 30 minutes before closing · Last takeout 1 hour before closing.' : 'Last table seated 30 minutes before closing · Last takeout 1 hour before closing.';
-    rollText('#location-note', note);
+    updateLocationText(location, note, animate);
     locationGlider(key, animate);
     const path = $('.route-line');
     if (path && hasGSAP && !prefersReduced) gsap.fromTo(path, { strokeDashoffset: 130 }, { strokeDashoffset: 0, duration: .8, ease: 'power2.out' });
@@ -173,7 +179,15 @@
   }
 
   function renderSignatures() {
-    $('#signature-track').innerHTML = signatureItems().map((item, index) => `<article class="signature-card" data-card-index="${index}"><img src="assets/opt/${images[index]}" width="900" height="1100" alt="${htmlEscape(item.name)} category dish atmosphere" loading="lazy"><div class="card-copy"><p class="kicker">Signature favorite</p><h3>${htmlEscape(item.name)}</h3><div class="card-rule"></div><p class="card-desc">${htmlEscape(item.description)}</p><span class="price">${htmlEscape(formatPrice(item.price))}</span></div></article>`).join('');
+    const imageAlts = [
+      'Bajun Cajun platter with shrimp jambalaya, sausage and seafood',
+      'Bourbon Street Combo with shrimp jambalaya, Andouille sausage and crab cake',
+      'Gulf Shores oysters on the half shell with fried sides',
+      'Crab cakes with golden baked seafood',
+      'Seaside Combo with battered fish and fried shrimp',
+      'Gumbo with crawfish, chicken, Andouille sausage and shrimp'
+    ];
+    $('#signature-track').innerHTML = signatureItems().map((item, index) => `<article class="signature-card" data-card-index="${index}"><img src="assets/opt/${images[index]}" width="900" height="1100" alt="${htmlEscape(imageAlts[index] || item.name + ' signature dish')}" loading="lazy"><div class="card-copy"><p class="kicker">Signature favorite</p><h3>${htmlEscape(item.name)}</h3><div class="card-rule"></div><p class="card-desc">${htmlEscape(item.description)}</p><span class="price">${htmlEscape(formatPrice(item.price))}</span></div></article>`).join('');
     if (!hasGSAP || prefersReduced || !ScrollTrigger) return;
     $$('.signature-card').forEach(card => {
       const image = $('img', card);
