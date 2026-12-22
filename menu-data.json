@@ -1,0 +1,1319 @@
+{
+  "version": 4,
+  "source": "menu-data.v3.json",
+  "categories": {
+    "lunch": {
+      "label": "Lunch",
+      "when": "Mon–Fri · 11am–3pm",
+      "sections": [
+        {
+          "title": "Appetizers",
+          "items": [
+            {
+              "name": "Hot Crab & Artichoke Dip",
+              "description": "Whole artichokes with real blue crab and a hint of minced garlic. Oven-baked and served with grilled garlic toast and tri-colored tortilla chips.",
+              "price": "16.99",
+              "tag": ""
+            },
+            {
+              "name": "Battered Crab Claws",
+              "description": "Blue crab claws hand battered in our special house batter and Cajun seasoning. Served with Cajun ranch dipping sauce.",
+              "price": "22.49",
+              "tag": ""
+            },
+            {
+              "name": "Hand-Cut Calamari",
+              "description": "Hand-cut calamari, battered with our special house batter and seasonings.",
+              "price": "15.99",
+              "tag": ""
+            },
+            {
+              "name": "Cajun Steamed Mussels",
+              "description": "A generous pound of black mussels, steamed and then tossed in our best blend of Cajun spices. Served with Butter Toasted Hoagie.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Fresh Colossal Oysters",
+              "description": "Straight from the Gulf Coast to you!",
+              "price": "3 · 17.99 / 9 · 32.99 / Charbroiled (6) · 29.99",
+              "tag": ""
+            },
+            {
+              "name": "Clam Strips",
+              "description": "Crispy, golden-brown clam strips. Served with cocktail sauce.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "Toasted Lobster, Shrimp & Scallop Ravioli",
+              "description": "Our take on a St. Louis tradition, except ours is stuffed with seafood, then fried to a golden brown and tossed in Cajun spices.",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Gator Bites",
+              "description": "A Gulf Shore's classic. Marinated, then battered and fried to golden brown. Coated with our best blend of Cajun seasoning. Served with our Cajun Ranch dipping sauce.",
+              "price": "16.99",
+              "tag": "Gator"
+            },
+            {
+              "name": "Crab Cakes",
+              "description": "Made in our kitchen to order. We start with real blue crab meat and Japanese style breadcrumbs, then we add many seasonings, including Old Bay.",
+              "price": "18.99",
+              "tag": ""
+            },
+            {
+              "name": "Creole Battered Pickles",
+              "description": "Sliced cucumbers aged in jalapeños, honey and our own blend of Creole spices, hand battered and fried to perfection. Served with Cajun Ranch sauce.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "N'Awlins Chicken Wings",
+              "description": "Marinated, seasoned & breaded. Battered and tossed in your choice of sauce.",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Cajun Okra",
+              "description": "Diced okra, battered, and tossed in a blend of very mild Cajun spices. Served with Cajun Ranch sauce.",
+              "price": "12.99",
+              "tag": ""
+            },
+            {
+              "name": "Shoreline Sampler",
+              "description": "Battered shrimp, Malibu coconut shrimp, lobster, shrimp & scallop ravioli, and hand-cut onion rings. A great foursome.",
+              "price": "22.99",
+              "tag": ""
+            },
+            {
+              "name": "Frog Legs",
+              "description": "Jumbo frog legs in our own signature butter and seasoning. Served with a Cajun ranch dipping sauce.",
+              "price": "16.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Soups & Salads",
+          "items": [
+            {
+              "name": "Cup of Soup",
+              "description": "Homemade.",
+              "price": "",
+              "tag": ""
+            },
+            {
+              "name": "New England Clam Chowder",
+              "description": "",
+              "price": "Cup 8.99 / Bowl 14.99",
+              "tag": ""
+            },
+            {
+              "name": "Chicken & Andouille Gumbo",
+              "description": "",
+              "price": "Cup 7.99 / Bowl 13.99",
+              "tag": ""
+            },
+            {
+              "name": "Spicy Crawfish & Okra Gumbo",
+              "description": "",
+              "price": "Cup 7.99 / Bowl 13.99",
+              "tag": ""
+            },
+            {
+              "name": "Best Ever Lobster Bisque",
+              "description": "Lobster pieces with fresh cream, slow cooked with our own mild Cajun spices, lobster base - and a hint of sherry. So smooth!",
+              "price": "Cup 9.99 / Bowl 15.99",
+              "tag": ""
+            },
+            {
+              "name": "Malibu Coconut Shrimp Salad",
+              "description": "Our hand-selected shrimp are double-dipped in our homemade batter and then our homemade coconut breading, deep fried, and nestled on top of a field of greens.",
+              "price": "32.99",
+              "tag": ""
+            },
+            {
+              "name": "Lobster & Seafood Salad",
+              "description": "A blend of romaine and field greens served with freshly sliced tomatoes, cucumbers, red onions and cheese. Topped with our chilled blend of lobster, shrimp & cod fish.",
+              "price": "23.99",
+              "tag": ""
+            },
+            {
+              "name": "Caesar Salad (Grilled Chicken or Salmon)",
+              "description": "Romaine lettuce, red onion slices, sliced tomatoes and fried wonton crisps tossed in Caesar dressing.",
+              "price": "Chicken 21.99 / Salmon 30.99",
+              "tag": ""
+            },
+            {
+              "name": "Spinach Salad (Grilled Chicken or Salmon)",
+              "description": "Fresh spinach topped with mandarin oranges, freshly sliced tomatoes and blend of cheeses. Served with Raspberry Balsamic Vinaigrette dressing.",
+              "price": "Chicken 24.99 / Salmon 32.99",
+              "tag": ""
+            },
+            {
+              "name": "Seared Cajun Tuna Salad",
+              "description": "Blackened tuna, seared rare…on top of blend of romaine lettuce, spinach, red onion slices and field greens. Topped with freshly sliced tomatoes and feta cheese. Served with our House dressing.",
+              "price": "32.99",
+              "tag": ""
+            },
+            {
+              "name": "Buffalo Shrimp Salad",
+              "description": "A blend of romaine and field greens served with freshly sliced tomatoes, cucumbers, red onions and cheese. Topped with jumbo battered shrimp, coated with our own blend of Cajun hot sauce.",
+              "price": "23.99",
+              "tag": ""
+            },
+            {
+              "name": "Soup & Salad Combo",
+              "description": "Your choice of cup of soup and side salad – combo served with corn muffin.",
+              "price": "15.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Fish or Chicken & Chips",
+          "items": [
+            {
+              "name": "Two Pieces of Our Famous, Hand-Battered & Blackened Fish, Served with Seasoned French Fries and Coleslaw",
+              "description": "Purchase a single piece of our famous fish for 1/2 the 2 piece listed below.",
+              "price": "",
+              "tag": ""
+            },
+            {
+              "name": "Red Snapper",
+              "description": "",
+              "price": "24.99 (+$3 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "Grouper",
+              "description": "",
+              "price": "26.99 (+$3 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "Tilapia",
+              "description": "",
+              "price": "17.99 (+$2 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "Catfish",
+              "description": "",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Corn Meal Catfish",
+              "description": "",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Cod*",
+              "description": "*Cod not available blackened.",
+              "price": "18.99",
+              "tag": ""
+            },
+            {
+              "name": "Chicken Tenders",
+              "description": "Fresh, marinated chicken breast tenders. Hand-cut, hand-battered and served with your choice of dipping sauce and two sides.",
+              "price": "17.99 / Buffalo 19.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Entrées",
+          "items": [
+            {
+              "name": "Honey BBQ Salmon",
+              "description": "A flaky 4 oz. salmon filet charbroiled and topped with our own honey BBQ sauce and battered onions rings.",
+              "price": "12.99",
+              "tag": ""
+            },
+            {
+              "name": "Battered Oysters",
+              "description": "Plump oysters, finished in our own homemade breading. Battered to a golden brown and tossed in our blend of mild Cajun spices.",
+              "price": "13.99",
+              "tag": ""
+            },
+            {
+              "name": "N'Awlins' Best Jambalaya",
+              "description": "Made from scratch with Andouille sausage, rice, shrimp, chicken, roasted peppers, mixed vegetables and onions.",
+              "price": "13.49",
+              "tag": ""
+            },
+            {
+              "name": "Half Dozen Shrimp \"Your Way\"",
+              "description": "Choice of battered, Malibu coconut, blackened, or sautéed in lemon, garlic or Cajun spice.",
+              "price": "13.99",
+              "tag": ""
+            },
+            {
+              "name": "Seafood Lasagna",
+              "description": "Layers of lasagna pasta stuffed with ricotta cheese, blue crab meat, crawfish tail meat and shrimp. Baked and topped with lobster sauce. Served with garlic toast.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "Shrimp & Grits",
+              "description": "Cheddar grits, topped with sautéed shrimp and our blend of bacon, Andouille, tomato, mild peppers and onion gravy. Served with our homemade honey sweet corn muffin.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "Crawfish & Shrimp Étouffée",
+              "description": "We slow-cook our roux, then we add crawfish tails and large shrimp to finish a traditional dish made our way. Served over yellow rice with choice of 1 side.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "Lobster, Shrimp and Scallop Ravioli",
+              "description": "Succulent stuffed ravioli topped with a creamy white wine sauce. Served with garlic toast.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "Ragin' Cajun",
+              "description": "Two hand-battered, hand-cut catfish fingers, our famous red beans and rice and charbroiled Andouille sausage. Served with 1 side and a corn muffin.",
+              "price": "13.99",
+              "tag": ""
+            },
+            {
+              "name": "Cajun-Seared Tuna",
+              "description": "Sautéed or chargrilled and seared rare. Served over yellow rice with choice of 1 side.",
+              "price": "12.99",
+              "tag": ""
+            },
+            {
+              "name": "Louisiana Fresh Fish & Shrimp (or Crawfish)",
+              "description": "Sautéed or chargrilled and covered with shrimp (or crawfish tail meat) in a white-wine cream sauce over rice. Served with two garlic toast.",
+              "price": "15.99 / Grouper 17.99",
+              "tag": ""
+            },
+            {
+              "name": "Alfredo Pasta",
+              "description": "Homemade alfredo sauce, cooked to order and tossed with penne pasta.",
+              "price": "14.99 / Shrimp or Blackened Chicken 14.99",
+              "tag": ""
+            },
+            {
+              "name": "Seaside Combo",
+              "description": "One piece of hand-battered cod and 3 hand-battered jumbo shrimp.",
+              "price": "13.99",
+              "tag": ""
+            },
+            {
+              "name": "BBQ Rib Tips",
+              "description": "Our own, famous, slow-cooked rib tips.",
+              "price": "13.99",
+              "tag": ""
+            },
+            {
+              "name": "Louisian' BBQ Shrimp",
+              "description": "A half dozen, peeled jumbo shrimp, sautéed in our own barbeque spice blend with a touch of tomato paste.",
+              "price": "14.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Sandwiches, Tacos, Burgers & More",
+          "items": [
+            {
+              "name": "Blue Crab Melt",
+              "description": "Blue crab blended with mayonnaise and seasonings piled on a toasted hoagie roll. Topped with melted American cheese and sliced tomato.",
+              "price": "21.99",
+              "tag": ""
+            },
+            {
+              "name": "N'Awlins Po' Boy Sandwiches",
+              "description": "Oven toasted hoagie fully-dressed with plenty of remoulade sauce. Choose: Battered Cod, Shrimp, Oysters, Calamari, Gator, Cornmeal Catfish or Crawfish.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "The Toasted Muffuletta Sandwich",
+              "description": "Mortadella, Genoa salami, ham, provolone and mozzarella cheese toasted on Sesame seed Italian bread.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Ocean Fish Sandwich",
+              "description": "Choice: Grouper, Mahi Mahi or Red Snapper. Charbroiled or Blackened. Served on toasted bun with Pico Sauce or Cajun Ranch, lettuce and tomato.",
+              "price": "19.99 (+$3 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "New England Lobster & Seafood Roll",
+              "description": "Lobster, shrimp and white fish with mayonnaise and special seasonings on a toasted hoagie roll.",
+              "price": "18.99",
+              "tag": ""
+            },
+            {
+              "name": "Crab Cake Sandwich",
+              "description": "8 oz. Homemade crab cake battered and served on a toasted bun with lettuce and tomato. Served with our homemade remoulade sauce.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Gulf Shores Tacos",
+              "description": "One soft tortilla shell filled with shredded cabbage, salsa blanca, shredded cheese and pico de gallo.",
+              "price": "",
+              "tag": ""
+            },
+            {
+              "name": "Gulf Shores Tacos – Calamari, Seared Tuna, Hand Battered Cod or Gator",
+              "description": "",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "Gulf Shores Tacos – Blackened Grouper, Blackened Red Snapper or Blackened Mahi Mahi",
+              "description": "",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Charbroiled Angus Cloud Burger",
+              "description": "100% Certified Angus, ½ lb. beef burger, prepared your way with romaine leaf, tomato and sliced pickles.",
+              "price": "17.39 (+$0.99 cheese)",
+              "tag": ""
+            }
+          ]
+        }
+      ]
+    },
+    "dinner": {
+      "label": "Dinner",
+      "when": "Always served",
+      "sections": [
+        {
+          "title": "Getting Started",
+          "items": [
+            {
+              "name": "Hot Crab & Artichoke Dip",
+              "description": "Whole artichokes with real blue crab and a hint of minced garlic. Oven-baked and served with grilled garlic toast and tri-colored tortilla chips.",
+              "price": "16.99",
+              "tag": ""
+            },
+            {
+              "name": "Battered Crab Claws",
+              "description": "Blue crab claws hand battered in our special house batter and Cajun seasoning. Served with Cajun ranch dipping sauce.",
+              "price": "22.49",
+              "tag": ""
+            },
+            {
+              "name": "Hand-Cut Calamari",
+              "description": "Hand-cut calamari, battered with our special house batter and seasonings.",
+              "price": "15.99",
+              "tag": ""
+            },
+            {
+              "name": "Cajun Steamed Mussels",
+              "description": "A generous pound of black mussels, steamed and then tossed in our best blend of Cajun spices. Served with Butter Toasted Hoagie.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Fresh Colossal Oysters",
+              "description": "Straight from the Gulf Coast to you!",
+              "price": "3 · 17.99 / 9 · 32.99",
+              "tag": ""
+            },
+            {
+              "name": "Clam Strips",
+              "description": "Crispy, golden-brown clam strips. Served with cocktail sauce.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "Toasted Lobster, Shrimp & Scallop Ravioli",
+              "description": "Our take on a St. Louis tradition, except ours is stuffed with seafood, then fried to a golden brown and tossed in Cajun spices.",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Creole Battered Crawfish Tails",
+              "description": "Crawfish tails battered in our Creole style batter then tossed in our own blend of Cajun and Creole seasonings. Served with Cajun Ranch dipping sauce.",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Gator Bites",
+              "description": "A Gulf Shore's classic. Marinated, then battered and fried to golden brown. Coated with our best blend of Cajun seasoning. Served with our Cajun Ranch dipping sauce.",
+              "price": "16.99",
+              "tag": ""
+            },
+            {
+              "name": "Crab Cakes",
+              "description": "Made in our kitchen to order. We start with real blue crab meat and Japanese style breadcrumbs, then we add many seasonings, including Old Bay.",
+              "price": "18.99",
+              "tag": ""
+            },
+            {
+              "name": "Creole Battered Pickles",
+              "description": "Sliced cucumbers aged in jalapeños, honey and our own blend of Creole spices, hand battered and fried to perfection. Served with Cajun Ranch sauce.",
+              "price": "14.99",
+              "tag": ""
+            },
+            {
+              "name": "N'Awlins Chicken Wings",
+              "description": "Marinated, seasoned & breaded. Battered and tossed in your choice of sauce.",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Cajun Okra",
+              "description": "Diced okra, battered, and tossed in a blend of very mild Cajun spices. Served with Cajun Ranch sauce.",
+              "price": "12.99",
+              "tag": ""
+            },
+            {
+              "name": "Shoreline Sampler",
+              "description": "Battered shrimp, Malibu coconut shrimp, lobster, shrimp & scallop ravioli, and hand-cut onion rings. A great foursome.",
+              "price": "22.99",
+              "tag": ""
+            },
+            {
+              "name": "Frog Legs",
+              "description": "Jumbo frog legs in our own signature butter and seasoning. Served with a Cajun ranch dipping sauce.",
+              "price": "16.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Homemade Soups & Gumbo",
+          "items": [
+            {
+              "name": "Best Ever Lobster Bisque",
+              "description": "Lobster pieces with fresh cream, slow cooked with our own mild Cajun spices, lobster base - and a hint of sherry. So smooth!",
+              "price": "Cup 9.99 / Bowl 15.99",
+              "tag": ""
+            },
+            {
+              "name": "New England Clam Chowder",
+              "description": "This clam chowder is made the old fashioned way, with hand selected clams, fresh cream, and tender potatoes.",
+              "price": "Cup 8.99 / Bowl 14.99",
+              "tag": ""
+            },
+            {
+              "name": "Spicy Crawfish & Okra Gumbo",
+              "description": "Crawfish tails, okra, onions, celery and rice (NO ANDOUILLE) simmered slowly in our secret blend of Creole seasonings. Spicy soup lovers only!",
+              "price": "Cup 7.99 / Bowl 13.99",
+              "tag": ""
+            },
+            {
+              "name": "Chicken & Andouille Gumbo",
+              "description": "Chicken Andouille sausage, okra, onions and celery are combined with rice, a secret blend of seasonings and simmered slowly. Not real spicy, just plain good!",
+              "price": "Cup 7.99 / Bowl 13.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Large Salads",
+          "items": [
+            {
+              "name": "Malibu Coconut Shrimp Salad",
+              "description": "Our hand-selected shrimp are double-dipped in our homemade batter and then our homemade coconut breading, deep fried, and nestled on top of a field of greens.",
+              "price": "24.99",
+              "tag": ""
+            },
+            {
+              "name": "Lobster & Seafood Salad",
+              "description": "A blend of romaine and field greens served with freshly sliced tomatoes, cucumbers, red onions and cheese. Topped with our chilled blend of lobster, shrimp & cod fish.",
+              "price": "23.99",
+              "tag": ""
+            },
+            {
+              "name": "Caesar Salad (Grilled Chicken or Salmon)",
+              "description": "Romaine lettuce, red onion slices, sliced tomatoes and fried wonton crisps tossed in Caesar dressing.",
+              "price": "Chicken 21.99 / Salmon 30.99",
+              "tag": ""
+            },
+            {
+              "name": "Spinach Salad (Grilled Chicken or Salmon)",
+              "description": "Fresh spinach topped with mandarin oranges, freshly sliced tomatoes and blend of cheeses. Served with Raspberry Balsamic Vinaigrette dressing.",
+              "price": "Chicken 24.99 / Salmon 32.99",
+              "tag": ""
+            },
+            {
+              "name": "Seared Cajun Tuna Salad",
+              "description": "Blackened tuna, seared rare…on top of blend of romaine lettuce, spinach, red onion slices and field greens. Topped with freshly sliced tomatoes and feta cheese. Served with our House dressing.",
+              "price": "23.99",
+              "tag": ""
+            },
+            {
+              "name": "Buffalo Shrimp Salad",
+              "description": "A blend of romaine and field greens served with freshly sliced tomatoes, cucumbers, red onions and cheese. Topped with jumbo battered shrimp, coated with our own blend of Cajun hot sauce.",
+              "price": "23.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Sandwiches, Burgers & More",
+          "items": [
+            {
+              "name": "Blue Crab Melt",
+              "description": "Blue crab blended with mayonnaise and seasonings piled on a toasted hoagie roll. Topped with melted American cheese and sliced tomato.",
+              "price": "21.99",
+              "tag": ""
+            },
+            {
+              "name": "Charbroiled Angus Cloud Burger",
+              "description": "100% Certified Angus, ½ lb. beef burger, prepared your way with romaine leaf, tomato and sliced pickles.",
+              "price": "17.39",
+              "tag": ""
+            },
+            {
+              "name": "The Toasted Muffuletta Sandwich",
+              "description": "Mortadella, Genoa salami, ham, provolone and mozzarella cheese toasted on Sesame seed Italian bread, topped with our olive salad in virgin olive oil. A great Bayou sandwich.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "New England Lobster & Seafood Roll",
+              "description": "Lobster, shrimp and white fish with mayonnaise and special seasonings on a toasted hoagie roll.",
+              "price": "18.99",
+              "tag": ""
+            },
+            {
+              "name": "Ocean Fish Sandwich",
+              "description": "Choice Grouper, Mahi Mahi or Red Snapper. Charbroiled or Blackened. Served on toasted bun with Pico Sauce or Cajun Ranch, lettuce and tomato.",
+              "price": "19.99 (+$3 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "Crab Cake Sandwich",
+              "description": "8 oz. Homemade crab cake battered and served on a toasted bun with lettuce and tomato. Served with our homemade remoulade sauce.",
+              "price": "20.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "'Best Ever' Seafood Tacos",
+          "items": [
+            {
+              "name": "Seafood Tacos",
+              "description": "Two large, flour tortillas stuffed with cabbage, salsa blanca, cheddar cheese and pico de gallo. Served with red beans & rice and coleslaw. Your choice: 24.99 or Mix and Match any two: 26.99. Premium Option (+$2).",
+              "price": "24.99 / 26.99",
+              "tag": ""
+            },
+            {
+              "name": "Taco Fish Choices",
+              "description": "Cod fish, Lobster & Shrimp, Blackened Grouper, Gator, Seared Tuna, Blackened Mahi Mahi, Charbroiled Shrimp, Calamari, Blackened Red Snapper",
+              "price": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Shrimp, Shrimp, Shrimp",
+          "items": [
+            {
+              "name": "Shrimp \"Your Way\"",
+              "description": "Choice of shrimp: Battered, Blackened (garlic butter or Cajun spice), Malibu coconut, or charbroiled. Choice of 2 sides.",
+              "price": "6 pc 26.99 / 10 pc 28.99",
+              "tag": ""
+            },
+            {
+              "name": "Shrimp & Crab Cake Combo",
+              "description": "Two of our homemade crab cakes and 6 jumbo shrimp cooked \"your way.\" Served with your choice of 2 sides.",
+              "price": "29.99",
+              "tag": ""
+            },
+            {
+              "name": "Shrimp & BBQ Rib Tips Combo",
+              "description": "Six jumbo shrimp, cooked \"your way\" and succulent slow cooked BBQ rib tips, served with fried sweet corn on the cob and coleslaw.",
+              "price": "30.99",
+              "tag": ""
+            },
+            {
+              "name": "Louisian' BBQ Shrimp",
+              "description": "Peeled, jumbo shrimp sautéed with our own tomato barbeque spice blend. Served with choice of two sides. A N'Awlins favorite!",
+              "price": "29.99",
+              "tag": ""
+            },
+            {
+              "name": "Malibu Coconut Shrimp",
+              "description": "Our hand-selected shrimp are double-dipped in our homemade batter and then our homemade coconut breading, deep fried in golden brown. Served with two sides.",
+              "price": "31.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Pastas from the Bayou",
+          "items": [
+            {
+              "name": "Blackened Chicken Alfredo Pasta",
+              "description": "Blackened chicken breast with our own blend of blackening seasonings, homemade sauce, red & yellow peppers and fresh shredded Parmesan cheese tossed with penne pasta. Served with garlic toast and side salad.",
+              "price": "28.99 (+$5 shrimp / +$7.99 lobster)",
+              "tag": ""
+            },
+            {
+              "name": "Louisian' Seafood Lasagna",
+              "description": "Layers of lasagna pasta stuffed with our own mixture of ricotta cheese, blue crab meat, crawfish tail meat and shrimp baked to perfection and topped with a lobster Alfredo sauce. Served with side salad and toasted hoagie bread.",
+              "price": "30.99",
+              "tag": ""
+            },
+            {
+              "name": "Jambalaya Pasta Alfredo",
+              "description": "Blackened Chicken, Blackened Shrimp & Andouille Sausage tossed with our pico lobster Alfredo sauce and penne pasta. Served with side salad and garlic toasted hoagie.",
+              "price": "34.99",
+              "tag": ""
+            },
+            {
+              "name": "Blackened Shrimp Alfredo",
+              "description": "Our homemade Alfredo sauce, tossed with red & yellow peppers, blackened shrimp and penne pasta. Served with side salad and toasted garlic hoagie.",
+              "price": "30.99 (+$5.99 chicken)",
+              "tag": ""
+            },
+            {
+              "name": "Lobster, Shrimp & Scallop Ravioli",
+              "description": "Our own homemade white wine and garlic creamy sauce over house made ravioli stuffed with lobster, shrimp and scallop. Served with garlic toast and side salad.",
+              "price": "30.99",
+              "tag": ""
+            },
+            {
+              "name": "Lobster & Seafood Alfredo",
+              "description": "Homemade alfredo pasta sauce and our own lobster, shrimp and white fish tossed with penne pasta and topped with fresh shaved Parmesan cheese. Served with garlic toast and side salad.",
+              "price": "30.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Steaks & Pork",
+          "items": [
+            {
+              "name": "Ribeye Steak",
+              "description": "USDA Choice 16 oz. Ribeye. Grilled to perfection served with your choice of 2 sides.",
+              "price": "43.99",
+              "tag": ""
+            },
+            {
+              "name": "Sirloin Filet Cut",
+              "description": "Not real hungry, but want steak? 8 oz., USDA Angus Beef, tender, great flavor, super value.",
+              "price": "28.99",
+              "tag": ""
+            },
+            {
+              "name": "BBQ Rib Tip Dinner",
+              "description": "Our own slow-cooked rib tips Seasoned with our blend of Louisian' spices. Voted one of St. Louis' best!",
+              "price": "25.99",
+              "tag": ""
+            },
+            {
+              "name": "Brown Sugar Pork Chop",
+              "description": "12 oz. hand-cut boneless chop. Marinated in our brown sugar sauce, char-grilled.",
+              "price": "27.99",
+              "tag": ""
+            },
+            {
+              "name": "Pork Porterhouse Chop",
+              "description": "12 oz. of the best cut pork that we could find. Rich in flavor. The King of all pork chops. Seasoned and chargrilled to perfection.",
+              "price": "25.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Ocean Fish",
+          "items": [
+            {
+              "name": "Cajun-Seared Tuna",
+              "description": "Sushi grade tuna is blackened in our own blend of spices and seared to rare. Drizzled with our Cajun Ranch sauce. Served on a bed of yellow rice with sautéed green beans.",
+              "price": "27.99",
+              "tag": ""
+            },
+            {
+              "name": "Louisian' Fresh Fish & Shrimp (or Crawfish)",
+              "description": "Blackened and topped with jumbo shrimp (or crawfish tail meat) in a white wine & garlic sauce. Served over dirty rice and sautéed green beans.",
+              "price": "Tilapia 25.99 / Red Snapper 30.99 / Grouper 34.99",
+              "tag": ""
+            },
+            {
+              "name": "Parmesan Crusted Fresh Fish",
+              "description": "Hand cut. Parmesan crusted and baked to perfection! Served with mashed potatoes and sautéed green beans.",
+              "price": "Tilapia 23.99 / Red Snapper 30.99 / Grouper 32.99",
+              "tag": ""
+            },
+            {
+              "name": "Crab Stuffed Fresh Fish",
+              "description": "Your fish choice stuffed with blue crab, then baked until moist and tender. Topped off with a white wine and garlic cream sauce and just a hint of garlic. Served with two sides.",
+              "price": "Tilapia 28.99 / Red Snapper 35.99 / Grouper 37.99",
+              "tag": ""
+            },
+            {
+              "name": "Citrus Sautéed Fresh Fish",
+              "description": "Send your taste buds on a culinary vacation. Mango and Mandarin orange salsa offers a refreshing and mild taste with the finest sautéed fresh fish. Served with two sides.",
+              "price": "Mahi Mahi 28.99 / Red Snapper 30.99 / Grouper 32.99",
+              "tag": ""
+            },
+            {
+              "name": "Fresh Fish Florentine",
+              "description": "Baked with fresh spinach, topped with our homemade white wine and garlic cream sauce. A wonderful flavor for any fish. Served with smashed red potatoes and sautéed green beans.",
+              "price": "Tilapia 23.99 / Red Snapper 29.99 / Grouper 32.99",
+              "tag": ""
+            },
+            {
+              "name": "Salmon \"Your Way\"",
+              "description": "Fresh, hand-cut salmon, prepared in your choice of 3 ways: Cajun Sautéed, Blackened or Honey BBQ, then topped with onion rings. Served with yellow rice and choice of one side.",
+              "price": "31.99",
+              "tag": ""
+            },
+            {
+              "name": "Mixed Ocean Fish Grill",
+              "description": "Choose 2 (Salmon, Mahi Mahi, Grouper, or Red Snapper) with 6 jumbo shrimp cooked \"your way\". Served with choice of 2 sides.",
+              "price": "32.99 (+$3 for blackened)",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Hand-Battered Fish or Chicken & Chips",
+          "items": [
+            {
+              "name": "Two Pieces of Our Famous, Hand-Battered or Blackened* (+$3) Fish, Served with Seasoned French Fries and Coleslaw",
+              "description": "Purchase a single piece of our famous fish for 1/2 the 2 piece listed below.",
+              "price": "",
+              "tag": ""
+            },
+            {
+              "name": "Red Snapper",
+              "description": "",
+              "price": "24.99 (+$3 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "Grouper",
+              "description": "",
+              "price": "26.99 (+$3 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "Tilapia",
+              "description": "",
+              "price": "17.99 (+$2 blackened)",
+              "tag": ""
+            },
+            {
+              "name": "Catfish",
+              "description": "",
+              "price": "17.99",
+              "tag": ""
+            },
+            {
+              "name": "Corn Meal Catfish",
+              "description": "",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Cod*",
+              "description": "*Cod not available blackened.",
+              "price": "18.99",
+              "tag": ""
+            },
+            {
+              "name": "Chicken Tenders",
+              "description": "Fresh, marinated chicken breast tenders. Hand-cut, hand-battered and served with your choice of dipping sauce and two sides.",
+              "price": "17.99 / Buffalo 19.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Clams, Crab Legs, & Seafood Boils",
+          "items": [
+            {
+              "name": "Crab Cakes",
+              "description": "Japanese-style bread crumbed and other seasonings.",
+              "price": "28.99",
+              "tag": ""
+            },
+            {
+              "name": "Clam Strips",
+              "description": "Crispy golden brown clam strips. Served with cocktail sauce.",
+              "price": "25.99",
+              "tag": ""
+            },
+            {
+              "name": "Oysters, Crab Cake & Clam Strips",
+              "description": "Panko Battered Oysters, our homemade crab cake and crispy golden clams strips.",
+              "price": "29.99",
+              "tag": ""
+            },
+            {
+              "name": "Snow Crab Legs",
+              "description": "A very generous pound of sweet snow crab legs, served with drawn butter.",
+              "price": "Market Price",
+              "tag": ""
+            },
+            {
+              "name": "Jumbo Gulf Shores Shrimp Boil (Peel & Eat)",
+              "description": "Over One Pound of Super Jumbo Shrimp served over parsley potatoes w/ sweet corn on the cob and Andouille sausage.",
+              "price": "Market Price",
+              "tag": ""
+            },
+            {
+              "name": "Jumbo Lobster Arms & Claws",
+              "description": "A Generous pound of scored Jumbo lobster arms and claws, Served with parsley potatoes, sweet corn on the cob and corn muffin.",
+              "price": "Market Price",
+              "tag": ""
+            },
+            {
+              "name": "N'Awlins Jumbo Crawfish Boil",
+              "description": "A Generous pound of the Largest Crawfish this side of N'Awlins, served with parsley potatoes, sweet corn on the cob and Andouille sausage – boiled in our best blend of Cajun seasoning.",
+              "price": "Market Price",
+              "tag": ""
+            },
+            {
+              "name": "Dump Dinner",
+              "description": "A traditional seafood boil dinner with Jumbo \"peel & eat\" shrimp, crab legs, mussels and Andouille sausage. Served over parsley potatoes and corn on the cob.",
+              "price": "Market Price",
+              "tag": ""
+            },
+            {
+              "name": "Kitchen Sink Seafood Boil",
+              "description": "A bounty of peel and eat shellfish, including; shrimp, clams, crab leg pieces, king crab pieces, lobster claw & arm pieces, mussels, jumbo crawfish and Andouille sausage – boiled in Cajun seasonings with sweet corn on the cob, over parsley potatoes.",
+              "price": "Market Price",
+              "tag": ""
+            },
+            {
+              "name": "Crab Legs & Shrimp Dinner for Two",
+              "description": "A full pound of sweet snow crab legs with drawn butter, ½ lb. of shrimp \"your way,\" four sides of your choice, two corn muffins, and a dessert of your choice for each person!",
+              "price": "Market Price",
+              "tag": ""
+            }
+          ]
+        }
+      ]
+    },
+    "signatures": {
+      "label": "Signatures",
+      "when": "Signature Favorites",
+      "sections": [
+        {
+          "title": "Signature Favorites",
+          "items": [
+            {
+              "name": "Bajun Cajun",
+              "description": "Hand-battered, hand-cut catfish fingers, our famous red beans & rice, charbroiled Andouille sausage and a homemade crab cake. Served with coleslaw.",
+              "price": "28.99",
+              "tag": ""
+            },
+            {
+              "name": "Bourbon Street Combo",
+              "description": "A lil' bit o' the bayou. Featuring our homemade shrimp jambalaya, Andouille sausage, a homemade crab cake, red beans & rice and coleslaw.",
+              "price": "27.99",
+              "tag": ""
+            },
+            {
+              "name": "Gulf Shores Oyster Platter",
+              "description": "A dozen plump oysters, finished in our signature, homemade breading, then battered and cooked to a golden brown. Served with seasoned fries and coleslaw.",
+              "price": "26.99",
+              "tag": ""
+            },
+            {
+              "name": "Crab Cakes",
+              "description": "A large order of our famous appetizer. We start with real blue crab meat, add Old Bay seasoning. Hand-breaded with Japanese-style bread crumbs and other seasonings.",
+              "price": "28.99",
+              "tag": ""
+            },
+            {
+              "name": "Seaside Combo",
+              "description": "Two of our hand-battered Cod fillets and 6 of our jumbo hand-battered shrimp. Served with two sides.",
+              "price": "26.99 (+$4 for 2 pcs Catfish / +$6 Cornmeal Catfish)",
+              "tag": ""
+            },
+            {
+              "name": "Whooooo Gumbo",
+              "description": "Crawfish tails, chicken, Andouille sausage and catfish simmered in a roux of blended Cajun spices, okra, roasted peppers and onions, diced tomatoes and long-grain rice, then topped with freshly poached jumbo shrimp. Served with our homemade corn muffin.",
+              "price": "26.99",
+              "tag": ""
+            },
+            {
+              "name": "N'Awlins Special Jambalaya",
+              "description": "Made from scratch with Andouille sausage, rice, shrimp, chicken, mixed vegetables, roasted peppers and onions. Served with a corn muffin and two sides.",
+              "price": "23.99",
+              "tag": ""
+            },
+            {
+              "name": "Admiral's Platter",
+              "description": "For the hearty appetite! 2 pieces of our hand-battered cod, 6 jumbo battered shrimp, panko battered oysters, clam strips and two sides.",
+              "price": "46.99",
+              "tag": ""
+            },
+            {
+              "name": "Shrimp & Grits",
+              "description": "Cheddar grits, topped with sautéed shrimp and Bayou Gravy (bacon, Andouille tomato, mild peppers and onion). Served with our homemade, honey sweet, corn muffin.",
+              "price": "23.99",
+              "tag": ""
+            },
+            {
+              "name": "Crawfish & Shrimp Étouffée",
+              "description": "We slow-cook our roux, then we add crawfish tails and large shrimp to finish a traditional dish made our way – over yellow rice and served with sautéed green beans.",
+              "price": "26.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Sides & Add-Ons",
+          "items": [
+            {
+              "name": "Sides",
+              "description": "Fried Sweet Corn on the Cob (+$2) · Coleslaw · Seasoned French Fries · Hush Puppies + Mac & Cheese · Fresh Sautéed Green Beans + Cheesy Grits + Cajun Okra · Side Salad (+$2) · Sautéed Spinach (+$2) · Dirty Rice · Yellow Rice · Twice Baked Potatoes (+$2.50) · Red Beans and Rice · Garlic Mashed Red Skin Potatoes · GS Seasoned Potato Wedges (available battered or boiled)",
+              "price": "",
+              "tag": ""
+            },
+            {
+              "name": "Add to Any Meal",
+              "description": "Shrimp \"Your Way\" (6) 12.99 · Jambalaya 8.99 · Crab Legs (2 Claws) Market Price · Crab Cake 10.99 · Side Salad 7.99",
+              "price": "",
+              "tag": ""
+            },
+            {
+              "name": "Salad Dressings",
+              "description": "House · Ranch · Cajun Ranch · Blue Cheese · Honey Mustard · Asian Dijon · Italian · French · Thousand Island · Caesar · Raspberry Vinaigrette",
+              "price": "",
+              "tag": ""
+            }
+          ]
+        }
+      ]
+    },
+    "brunch": {
+      "label": "Brunch",
+      "when": "Sunday Brunch · 11:00am–2:30pm · Not available at Edwardsville, IL",
+      "sections": [
+        {
+          "title": "Brunch Drinks",
+          "items": [
+            {
+              "name": "Gulf Shores Bloody Mary",
+              "description": "",
+              "price": "10.00",
+              "tag": ""
+            },
+            {
+              "name": "Orange Juice Mimosa",
+              "description": "Ask about additional flavors +$2",
+              "price": "9.00",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Brunch Entrées",
+          "items": [
+            {
+              "name": "Oysters Benedict",
+              "description": "Gulf oysters, perfectly battered in our signature, homemade seafood batter atop English muffins, poached eggs and Cajun Hollandaise sauce. Served with battered potato wedges.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Gator Benedict",
+              "description": "Gator tenderloins, marinated and perfectly battered in our Cajun corn meal batter atop English muffins, poached eggs and Cajun Hollandaise sauce. Served with battered potato wedges.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Steak Frittata",
+              "description": "Open-faced omelet topped with sliced ribeye, roasted peppers and onions, melted cheeses and Cajun Ranch sauce. Served with battered potato wedges and a toasted English muffin.",
+              "price": "21.99",
+              "tag": ""
+            },
+            {
+              "name": "Famous Shrimp & Grits",
+              "description": "Hot, stone-ground grits, topped with sautéed shrimp and our blend of bacon, Andouille sausage, tomato, mild peppers and onion gravy. Served with our homemade, honey sweet corn muffin.",
+              "price": "23.99",
+              "tag": ""
+            },
+            {
+              "name": "Eggs Chesapeake",
+              "description": "Our homemade, battered blue crab cakes atop English muffins, topped with poached eggs and Cajun hollandaise sauce. Served with battered potato wedges.",
+              "price": "24.99",
+              "tag": ""
+            },
+            {
+              "name": "Crawfish & Shrimp Frittata",
+              "description": "Open-faced omelet topped with crawfish tails and shrimp. Pico de gallo, melted cheeses and a spicy Creole sauce. Served with battered potato wedges and a toasted English muffin.",
+              "price": "18.99",
+              "tag": ""
+            },
+            {
+              "name": "Bananas Foster French Toast",
+              "description": "Our own, griddled French toast, topped with freshly sliced marinated bananas in a freshly flamed bananas foster syrup. Served with bacon or Andouille sausage.",
+              "price": "19.99",
+              "tag": ""
+            },
+            {
+              "name": "Shrimp & Lobster Quiche",
+              "description": "Fresh spinach, roasted red peppers, shrimp and lobster mixed with fresh eggs and a blend of cheeses. Served with fresh fruit.",
+              "price": "17.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Brunch Sides",
+          "items": [
+            {
+              "name": "Battered Potato Wedges",
+              "description": "",
+              "price": "5.99",
+              "tag": ""
+            },
+            {
+              "name": "Andouille Sausage",
+              "description": "",
+              "price": "5.99",
+              "tag": ""
+            },
+            {
+              "name": "Cheesy Grits",
+              "description": "",
+              "price": "4.99",
+              "tag": ""
+            },
+            {
+              "name": "English Muffins",
+              "description": "",
+              "price": "2.29",
+              "tag": ""
+            },
+            {
+              "name": "Dirty Rice",
+              "description": "",
+              "price": "4.99",
+              "tag": ""
+            },
+            {
+              "name": "Bacon (4)",
+              "description": "",
+              "price": "6.99",
+              "tag": ""
+            },
+            {
+              "name": "Yellow Rice",
+              "description": "",
+              "price": "4.99",
+              "tag": ""
+            },
+            {
+              "name": "Eggs (your way)",
+              "description": "Add Cheese +1.29",
+              "price": "6.29",
+              "tag": ""
+            }
+          ]
+        }
+      ]
+    },
+    "drinks": {
+      "label": "Drinks",
+      "when": "Bar & beverages",
+      "sections": [
+        {
+          "title": "Wine",
+          "items": [
+            {
+              "name": "Red",
+              "description": "Cabernet · Pinot Noir · Merlot · Blend",
+              "price": "Glass 9.99 / Bottle 39.99",
+              "tag": ""
+            },
+            {
+              "name": "White",
+              "description": "Chardonnay · Riesling · Pinot Grigio · Moscato · Sauvignon Blanc",
+              "price": "Glass 9.99 / Bottle 39.99",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Specialty Drinks",
+          "items": [
+            {
+              "name": "Tropical Depression",
+              "description": "$13. Malibu Rum, Southern Comfort, Absolut Vodka, Orange Juice and Pineapple Juice. Any place on the Gulf Coast will do!",
+              "price": "",
+              "tag": "13.00"
+            },
+            {
+              "name": "Uncle Henny",
+              "description": "A sweet refreshing beverage from a dixie relative… Hennessey, Grand Marnier, House Sour Mix & Strawberry Purée.",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Sazerac (Sas-Uh-Rac)",
+              "description": "The official drink of New Orleans! Rye whiskey, Herbsaint (anise flavored liquor), Peychaud's bitters, and Simple Syrup, chilled and served straight up.",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Cat Five Hurricane",
+              "description": "Captain Morgan Rum, Passion Fruit juice and pineapple juice, Gulf Shores Hurricane Mix – topped with Meyer's Dark Rum. Garnished with orange slices.",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Gulf Shores Mojito",
+              "description": "White Rum, a handful of fresh mint, pure cane sugar, muddled with fresh lime and soda. Our Mojito is just better!",
+              "price": "",
+              "tag": "14.00"
+            },
+            {
+              "name": "Tropical Mule",
+              "description": "Absolut Mango Vodka, mango passion fruit and agave sugar. The love affair with mango has gone viral.",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Mardi Gras Margarita",
+              "description": "Carbdos Cranberry, Don Julio, Triple Sec, Lime Juice, Sour Mix, Midori, Filthy Cherry Juice.",
+              "price": "",
+              "tag": "15.00"
+            }
+          ]
+        },
+        {
+          "title": "Martinis",
+          "items": [
+            {
+              "name": "Appletini",
+              "description": "Apple Pucker, Absolut Vodka, Lemonade, Triple Sec, Simple Syrup",
+              "price": "",
+              "tag": "14.00"
+            },
+            {
+              "name": "Bananas Foster Martini",
+              "description": "Banana Liqueur, Absolut Vanilla, Dark Rum, Simple Syrup, Butterscotch Schnapps, Whipped Cream",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Chocolate Drop Martini",
+              "description": "Chocolate Liqueur, Vanilla Vodka, Simple Syrup",
+              "price": "",
+              "tag": "14.00"
+            },
+            {
+              "name": "Dirty Martini",
+              "description": "Dry Vermouth, Olive Brine, Absolut Vodka or Hendricks",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Espresso Martini",
+              "description": "Kahlua, Van Gogh Double Espresso Vodka, Kahlua – Want to make it creamy add a shot of Bailey's",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Hurricane Tini",
+              "description": "Captain Morgan, Light Rum, Passion Fruit Juice, Pineapple Juice, Grenadine",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Keylime Martini",
+              "description": "Key Lime juice mixed with Absolut Vanilla, pineapple juice, and a splash of sweet cream. A mighty taste of Key West.",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Lemon Drop Martini",
+              "description": "Absolut Vodka, Lemon Juice, Simple Syrup",
+              "price": "",
+              "tag": "14.00"
+            },
+            {
+              "name": "Mangorita Tini",
+              "description": "Mango Purée, Absolut Mango, Triple Sec, Lemonade",
+              "price": "",
+              "tag": "15.00"
+            },
+            {
+              "name": "Watermelon Martini",
+              "description": "Watermelon Pucker, Lime Juice, Absolut Vodka, Sour Mix, Simple Syrup",
+              "price": "",
+              "tag": "15.00"
+            }
+          ]
+        },
+        {
+          "title": "Beer",
+          "items": [
+            {
+              "name": "On Tap – Bud Light",
+              "description": "15oz · 16oz · 26oz",
+              "price": "7.00 / 7.00 / 8.49",
+              "tag": ""
+            },
+            {
+              "name": "On Tap – Michelob Ultra",
+              "description": "15oz · 16oz · 26oz",
+              "price": "7.00 / 7.00 / 8.49",
+              "tag": ""
+            },
+            {
+              "name": "On Tap – Blue Moon",
+              "description": "15oz · 16oz · 26oz",
+              "price": "7.00 / 7.00 / 8.49",
+              "tag": ""
+            },
+            {
+              "name": "On Tap – IPA Selection",
+              "description": "15oz · 16oz · 26oz",
+              "price": "7.00 / 7.00 / 8.49",
+              "tag": ""
+            },
+            {
+              "name": "On Tap – Seasonal Selections",
+              "description": "4 on Tap! 15oz · 16oz · 26oz",
+              "price": "7.00 / 7.00 / 8.49",
+              "tag": ""
+            },
+            {
+              "name": "Domestic Bottle",
+              "description": "Bud · Bud Light · Bud Select · Busch Light · Coors Light · Michelob Ultra · Miller Lite · Yuengling (St. Peters) / Michelob Golden Light (Creve Coeur)",
+              "price": "",
+              "tag": ""
+            },
+            {
+              "name": "Premium Bottle",
+              "description": "Abita Amber · Abita Purple Haze · Corona · Seasonal Selection · Heineken · Modelo Especial · Seasonal Selection · Non-Alcoholic: Bud Zero · Other: Seasonal Seltzer",
+              "price": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "title": "Beverages",
+          "items": [
+            {
+              "name": "Beverages",
+              "description": "Coke · Coke Zero · Dr Pepper · Diet Dr Pepper · Sprite · Lemonade · Barq's Root Beer · Coffee (Decaf & Regular) · Hot Tea · Iced Tea (Sweetened or Unsweetened) · Peach Tea · Raspberry Tea · Orange Fanta · Strawberry Lemonade",
+              "price": "",
+              "tag": ""
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "totalItems": 192
+}
