@@ -12,7 +12,7 @@
   const locations = {
     creve: { name: 'Creve Coeur', address: '12528 Olive Blvd, Creve Coeur, MO 63141', phone: '314-878-3306', tel: '3148783306', maps: '12528+Olive+Blvd+Creve+Coeur+MO+63141', hours: 'Mon–Thu 11:00am–9:00pm · Fri–Sat 11:00am–10:00pm · Sun 11:00am–9:00pm' },
     peters: { name: 'St. Peters', address: '5256 N Service Road, St. Peters, MO 63376', phone: '636-279-1610', tel: '6362791610', maps: '5256+N+Service+Road+St.+Peters+MO+63376', hours: 'Mon–Thu 11:00am–9:00pm · Fri–Sat 11:00am–10:00pm · Sun 11:00am–9:00pm' },
-    edwardsville: { name: 'Edwardsville', address: '215 Harvard Dr, Edwardsville, IL 62025', phone: '618-650-9106', tel: '6186509106', maps: '215+Harvard+Dr+Edwardsville+IL+62025', hours: 'Permanently closed (Google Maps). Relocated to Fairview Heights, IL.' }
+    fairview: { name: 'Fairview Heights', address: '6900 N Illinois St, Fairview Heights, IL 62208', phone: '636-248-6228', tel: '6362486228', maps: '6900+N+Illinois+St+Fairview+Heights+IL+62208', hours: 'Sun–Thu 11:00am–9:00pm · Fri–Sat 11:00am–10:00pm' }
   };
   const images = [
     'gs_AdobeStock_721885966.webp', 'gs_Header_Image_for_Home_page_-tinypng.webp', 'gs_297944524_10160073187581125_3960542467291904546_n.webp',
@@ -160,12 +160,10 @@
     const maps = `https://www.google.com/maps/search/?api=1&query=${location.maps}`;
     ['#location-call', '#header-call', '#dock-call'].forEach(selector => { const element = $(selector); if (element) element.href = `tel:${location.tel}`; });
     ['#location-directions', '#header-directions', '#dock-directions'].forEach(selector => { const element = $(selector); if (element) element.href = maps; });
-    const note = key === 'edwardsville' ? 'Brunch is not available at Edwardsville, IL. Last table seated 30 minutes before closing · Last takeout 1 hour before closing.' : 'Last table seated 30 minutes before closing · Last takeout 1 hour before closing.';
+    const note = key === 'fairview' ? 'Brunch is not listed at Fairview Heights. Last table seated 30 minutes before closing · Last takeout 1 hour before closing.' : 'Last table seated 30 minutes before closing · Last takeout 1 hour before closing.';
     updateLocationText(location, note, animate);
     locationGlider(key, animate);
-    const path = $('.route-line');
-    if (path && hasGSAP && !prefersReduced) gsap.fromTo(path, { strokeDashoffset: 130 }, { strokeDashoffset: 0, duration: .8, ease: 'power2.out' });
-    const activeCategory = state.category === 'brunch' && key === 'edwardsville' ? 'dinner' : state.category;
+    const activeCategory = state.category === 'brunch' && key === 'fairview' ? 'dinner' : state.category;
     if (activeCategory !== state.category) { state.category = activeCategory; renderMealTabs(); renderMenu(); }
   }
 
@@ -234,7 +232,7 @@
   }
 
   function changeCategory(category) {
-    if (!state.data.categories[category] || (category === 'brunch' && state.location === 'edwardsville')) return;
+    if (!state.data.categories[category] || (category === 'brunch' && state.location === 'fairview')) return;
     const oldRows = $$('.menu-row:not([data-hidden=true])');
     state.category = category;
     if (hasGSAP && oldRows.length && !prefersReduced) gsap.to(oldRows, { opacity: 0, y: 14, stagger: .008, duration: .22, ease: 'power2.in' });
@@ -372,15 +370,6 @@
     }));
   }
 
-  function setupRoutePulse() {
-    const path = $('.route-line');
-    if (!path || !hasGSAP || prefersReduced) return;
-    const pulse = document.createElement('span');
-    pulse.className = 'route-pulse';
-    pulse.setAttribute('aria-hidden', 'true');
-    $('.route-wrap').appendChild(pulse);
-    gsap.to(pulse, { x: '+=24', opacity: .25, repeat: -1, yoyo: true, duration: 1.15, ease: 'sine.inOut' });
-  }
 
   function setupLocationPersistence() {
     const saved = localStorage.getItem('gs-location');
@@ -390,11 +379,11 @@
 
   function setupBrunchGuard() {
     $$('#meal-tabs [data-category="brunch"]').forEach(tab => tab.addEventListener('click', event => {
-      if (state.location !== 'edwardsville') return;
+      if (state.location !== 'fairview') return;
       event.preventDefault();
       const notice = $('#menu-notice');
       notice.hidden = false;
-      notice.textContent = 'Brunch is not available at Edwardsville, IL. Choose Creve Coeur or St. Peters for brunch service.';
+      notice.textContent = 'Brunch is not listed at Fairview Heights. Choose Creve Coeur or St. Peters for brunch service.';
       if (hasGSAP && !prefersReduced) gsap.fromTo(notice, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .35, ease: 'power3.out' });
     }));
   }
@@ -410,7 +399,7 @@
       renderSignatures(); renderMealTabs(); renderMenu(); setupSearch(); setupLocations();
       setupBrunchGuard();
       heroEntrance(); heroScroll(); headerMotion(); signatureScroll(); setupPhotoReveals(); setupResizeRefresh();
-      setupHeroPointerLight(); setupMobileCarouselProgress(); /* route pulse removed: stray dot above THREE SHORES, ONE TABLE */
+      setupHeroPointerLight(); setupMobileCarouselProgress();
       if (hasGSAP && ScrollTrigger) { ScrollTrigger.refresh(); window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true }); }
       document.body.classList.add('is-ready');
     } catch (error) {
